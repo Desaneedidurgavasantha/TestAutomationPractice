@@ -1,0 +1,14 @@
+{
+  "name": "test-automation-practice",
+  "version": "1.0.0",
+  "description": "Playwright JavaScript POM automation for Test Automation Practice",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:chromium": "playwright test --project=chromium",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.58.0"
+  }
+}

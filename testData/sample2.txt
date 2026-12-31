@@ -1,0 +1,1 @@
+Second sample file for Playwright multiple-file upload testing.
